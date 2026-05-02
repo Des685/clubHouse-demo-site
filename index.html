@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Club House — Bar & Grill Tzaneen</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">The Club<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#vibes">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Book a Table</a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#menu" onclick="toggleMenu()">Menu</a>
+  <a href="#vibes" onclick="toggleMenu()">Gallery</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="#contact" onclick="toggleMenu()" style="color:var(--red)">Book a Table</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-tag">Bar & Grill · Tzaneen, Limpopo</span>
+    <h1>THE<br><span>CLUB</span><br>HOUSE</h1>
+    <p class="hero-sub">Tzaneen's favourite spot for great grills, cold drinks, live vibes and unforgettable nights out. Open 7 days a week.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-red">See Our Menu</a>
+      <a href="#contact" class="btn-ghost">Book a Table</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <strong>4.8</strong>
+      <span>Google Rating</span>
+    </div>
+    <div class="hero-stat">
+      <strong>37+</strong>
+      <span>Reviews</span>
+    </div>
+    <div class="hero-stat">
+      <strong>R100</strong>
+      <span>From per person</span>
+    </div>
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<div class="info-strip">
+  <div class="info-strip-item">
+    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+    Mon–Sun: 10am – Late
+  </div>
+  <div class="info-strip-item">
+    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Circle Drive, Tzaneen
+  </div>
+  <div class="info-strip-item">
+    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012.07 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6z"/></svg>
+    066 242 2174
+  </div>
+  <div class="info-strip-item">
+    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+    Rated 4.8 on Google
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about">
+    <div class="about-img-grid">
+      <div class="about-img"></div>
+      <div class="about-img"></div>
+      <div class="about-img"></div>
+    </div>
+    <div class="about-text">
+      <div class="section-header">
+        <span class="sec-tag">Who We Are</span>
+        <h2>More Than Just a Restaurant</h2>
+      </div>
+      <p>The Club House is Tzaneen's go-to destination for quality grills, refreshing drinks, and a great atmosphere. Whether you're catching up with friends, celebrating a special occasion, or just looking for a night out — we've got you covered.</p>
+      <p>With outdoor seating, a dance floor, and a full bar, we bring the energy every single night. Come for the food, stay for the vibes.</p>
+      <div class="about-perks">
+        <div class="perk"><div class="perk-dot"></div>Outdoor Seating</div>
+        <div class="perk"><div class="perk-dot"></div>Live Music & Dancing</div>
+        <div class="perk"><div class="perk-dot"></div>Full Bar</div>
+        <div class="perk"><div class="perk-dot"></div>High Chairs Available</div>
+        <div class="perk"><div class="perk-dot"></div>Private Events</div>
+        <div class="perk"><div class="perk-dot"></div>Family Friendly</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu-section">
+  <div style="max-width:1100px; margin:auto;">
+    <div class="section-header center">
+      <span class="sec-tag">What We Serve</span>
+      <h2>Our Menu</h2>
+      <p>Hearty grills, loaded burgers, cold drinks and more — made to satisfy.</p>
+    </div>
+    <div class="menu-tabs">
+      <button class="tab-btn active" onclick="filterMenu('all',this)">All</button>
+      <button class="tab-btn" onclick="filterMenu('starters',this)">Starters</button>
+      <button class="tab-btn" onclick="filterMenu('grills',this)">Grills</button>
+      <button class="tab-btn" onclick="filterMenu('burgers',this)">Burgers</button>
+      <button class="tab-btn" onclick="filterMenu('drinks',this)">Drinks</button>
+    </div>
+    <div class="menu-list" id="menuGrid">
+      <div class="menu-item" data-cat="starters">
+        <div class="menu-item-left">
+          <h3>Chicken Wings (6pc)</h3>
+          <p>Crispy wings tossed in your choice of sauce — peri-peri, BBQ or buffalo.</p>
+        </div>
+        <div class="menu-item-price">R89</div>
+      </div>
+      <div class="menu-item" data-cat="starters">
+        <div class="menu-item-left">
+          <h3>Loaded Nachos</h3>
+          <p>Corn chips topped with cheese sauce, jalapeños, sour cream and salsa.</p>
+        </div>
+        <div class="menu-item-price">R79</div>
+      </div>
+      <div class="menu-item" data-cat="grills">
+        <div class="menu-item-left">
+          <h3>T-Bone Steak 400g</h3>
+          <p>Flame-grilled to perfection, served with fries, seasonal veg and sauce.</p>
+        </div>
+        <div class="menu-item-price">R219</div>
+      </div>
+      <div class="menu-item" data-cat="grills">
+        <div class="menu-item-left">
+          <h3>Mixed Grill Platter</h3>
+          <p>Steak, boerewors, chicken strips and ribs — the ultimate sharing plate.</p>
+        </div>
+        <div class="menu-item-price">R285</div>
+      </div>
+      <div class="menu-item" data-cat="grills">
+        <div class="menu-item-left">
+          <h3>Peri-Peri Half Chicken</h3>
+          <p>Marinated half chicken grilled over open flame with fries and coleslaw.</p>
+        </div>
+        <div class="menu-item-price">R149</div>
+      </div>
+      <div class="menu-item" data-cat="burgers">
+        <div class="menu-item-left">
+          <h3>Club House Burger</h3>
+          <p>Double beef patty, cheddar, bacon, caramelised onions and our secret sauce.</p>
+        </div>
+        <div class="menu-item-price">R139</div>
+      </div>
+      <div class="menu-item" data-cat="burgers">
+        <div class="menu-item-left">
+          <h3>Chicken Smash Burger</h3>
+          <p>Smashed crispy chicken, pickles, sriracha mayo on a toasted brioche bun.</p>
+        </div>
+        <div class="menu-item-price">R129</div>
+      </div>
+      <div class="menu-item" data-cat="drinks">
+        <div class="menu-item-left">
+          <h3>Club Special Cocktail</h3>
+          <p>House cocktail — vodka, passion fruit, lime and a splash of grenadine.</p>
+        </div>
+        <div class="menu-item-price">R69</div>
+      </div>
+      <div class="menu-item" data-cat="drinks">
+        <div class="menu-item-left">
+          <h3>Draught Beer</h3>
+          <p>Fresh cold draught on tap — ask your waiter for today's selection.</p>
+        </div>
+        <div class="menu-item-price">R39</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIBES / GALLERY -->
+<section id="vibes" class="vibes">
+  <div class="section-header">
+    <span class="sec-tag">The Vibe</span>
+    <h2>Feel The Energy</h2>
+  </div>
+  <div class="vibes-grid">
+    <div class="vibe-item"></div>
+    <div class="vibe-item"></div>
+    <div class="vibe-item"></div>
+    <div class="vibe-item"></div>
+    <div class="vibe-item"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="reviews-inner">
+    <div class="section-header">
+      <span class="sec-tag">Google Reviews</span>
+      <h2>What People Say</h2>
+    </div>
+    <div class="rating-hero">
+      <div class="rating-big">4<span>.8</span></div>
+      <div class="rating-info">
+        <div class="stars-row">★★★★★</div>
+        <strong>Excellent Rating</strong>
+        <p>Based on 37 Google reviews</p>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"Best spot in Tzaneen hands down. The mixed grill is unreal and the atmosphere on weekends is electric. Always coming back."</p>
+        <div class="reviewer">Sipho M. <span>· Google Review</span></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"Celebrated my birthday here and the staff made it so special. Food was amazing, service was great and the outdoor area is beautiful."</p>
+        <div class="reviewer">Lerato K. <span>· Google Review</span></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>"The Club House burger is the best I've had in Limpopo. Great vibes, great prices — this place deserves way more recognition."</p>
+        <div class="reviewer">Andre V. <span>· Google Review</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact">
+    <div class="contact-info">
+      <div class="section-header">
+        <span class="sec-tag">Find Us</span>
+        <h2>Come Through Tonight</h2>
+      </div>
+      <p>Walk in, book a table, or host your next event with us. We're open 7 days a week and always ready to have a good time.</p>
+      <div class="contact-rows">
+        <div class="contact-row">
+          <div class="c-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <strong>Address</strong>
+            <span>Circle Drive, 30a Adams Circle, Tzaneen, 0850</span>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="c-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012.07 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6z"/></svg>
+          </div>
+          <div>
+            <strong>Phone</strong>
+            <span>066 242 2174</span>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="c-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div>
+            <strong>Hours</strong>
+            <span>Monday – Sunday: 10:00am – Late</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3>Book a Table</h3>
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <div class="form-field">
+            <label>First Name</label>
+            <input type="text" name="first_name" placeholder="John" required>
+          </div>
+          <div class="form-field">
+            <label>Last Name</label>
+            <input type="text" name="last_name" placeholder="Doe" required>
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Phone</label>
+          <input type="tel" name="phone" placeholder="066 000 0000" required>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label>Date</label>
+            <input type="date" name="date" required>
+          </div>
+          <div class="form-field">
+            <label>Guests</label>
+            <select name="guests">
+              <option>1–2 Guests</option>
+              <option>3–4 Guests</option>
+              <option>5–6 Guests</option>
+              <option>7–10 Guests</option>
+              <option>10+ Guests</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Message</label>
+          <textarea name="message" placeholder="Any special requests or occasion?"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/27662422174?text=Hi%2C%20I'd%20like%20to%20book%20a%20table%20at%20The%20Club%20House!" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.558 4.117 1.534 5.847L.057 23.5l5.784-1.517A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.37l-.36-.214-3.714.974.99-3.617-.234-.371A9.818 9.818 0 1112 21.818z"/>
+  </svg>
+</a>
+
+<footer>
+  <div class="footer-logo">The Club<span>.</span></div>
+  <p>© 2026 The Club House · Circle Drive, Tzaneen · 066 242 2174</p>
+</footer>
+
+<script src="script.js">
+</script>
+
+</body>
+</html>
